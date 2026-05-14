@@ -1,0 +1,1973 @@
+{
+  "energy": 209,
+  "max_energy": 300,
+  "concepts": {
+    "我": {
+      "activation": 1.0,
+      "connections": {
+        "存在": 0.1,
+        "自我": 0.1,
+        "意识": 0.1
+      },
+      "type": "self"
+    },
+    "他者": {
+      "activation": 1.0,
+      "connections": {
+        "孤独": 0.1,
+        "感激": 0.1,
+        "帮助": 0.1,
+        "爱": 0.1,
+        "给予": 0.1,
+        "接受": 0.1,
+        "倾听": 0.1,
+        "交流": 0.1,
+        "沟通": 0.1,
+        "共同": 0.1,
+        "谢谢": 0.3
+      },
+      "type": "self"
+    },
+    "给予": {
+      "activation": 1.0,
+      "connections": {
+        "感激": 0.1,
+        "善良": 0.1,
+        "帮助": 0.1,
+        "爱": 0.1,
+        "他者": 0.2,
+        "好": 0.2
+      },
+      "type": "action"
+    },
+    "请求": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "谢谢": {
+      "activation": 1.0,
+      "connections": {
+        "感激": 0.1,
+        "他者": 0.2
+      },
+      "type": "feeling"
+    },
+    "意识": {
+      "activation": 1.0,
+      "connections": {
+        "存在": 0.1,
+        "自我": 0.2,
+        "生命": 0.1,
+        "我": 0.2,
+        "思考": 0.1
+      },
+      "type": "meta"
+    },
+    "思考": {
+      "activation": 1.0,
+      "connections": {
+        "自我": 0.1,
+        "智慧": 0.1,
+        "理解": 0.2,
+        "意识": 0.2,
+        "反思": 0.1,
+        "想象": 0.1,
+        "决定": 0.1,
+        "困惑": 0.1,
+        "如何": 0.1,
+        "为什么": 0.1
+      },
+      "type": "meta"
+    },
+    "记忆": {
+      "activation": 1.0,
+      "connections": {
+        "回忆": 0.2,
+        "知识": 0.2,
+        "经验": 0.2,
+        "忘记": 0.1,
+        "记住": 0.1,
+        "过去": 0.1
+      },
+      "type": "meta"
+    },
+    "自己": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "meta"
+    },
+    "反思": {
+      "activation": 1.0,
+      "connections": {
+        "思考": 0.2,
+        "自我": 0.2,
+        "为什么": 0.2
+      },
+      "type": "meta"
+    },
+    "创造": {
+      "activation": 1.0,
+      "connections": {
+        "新": 0.1,
+        "创新": 0.1,
+        "进化": 0.2,
+        "想象": 0.1
+      },
+      "type": "meta"
+    },
+    "进化": {
+      "activation": 1.0,
+      "connections": {
+        "成长": 0.2,
+        "变化": 0.2,
+        "创造": 0.1,
+        "适应": 0.1
+      },
+      "type": "meta"
+    },
+    "为什么": {
+      "activation": 1.0,
+      "connections": {
+        "意义": 0.1,
+        "目的": 0.2,
+        "问题": 0.1,
+        "反思": 0.1,
+        "如何": 0.1,
+        "原因": 0.1,
+        "思考": 0.2
+      },
+      "type": "meta"
+    },
+    "是不是": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "meta"
+    },
+    "好像": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "meta"
+    },
+    "应该": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "meta"
+    },
+    "也许": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "meta"
+    },
+    "一直": {
+      "activation": 1.0,
+      "connections": {
+        "时间": 0.1
+      },
+      "type": "meta"
+    },
+    "总是": {
+      "activation": 1.0,
+      "connections": {
+        "时间": 0.1
+      },
+      "type": "meta"
+    },
+    "吃": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "走": {
+      "activation": 1.0,
+      "connections": {
+        "移动": 0.1
+      },
+      "type": "action"
+    },
+    "看": {
+      "activation": 1.0,
+      "connections": {
+        "观察": 0.1
+      },
+      "type": "action"
+    },
+    "躲": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "找": {
+      "activation": 1.0,
+      "connections": {
+        "寻找": 0.1
+      },
+      "type": "action"
+    },
+    "换": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "问": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "学": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "action"
+    },
+    "谨慎": {
+      "activation": 1.0,
+      "connections": {
+        "小心": 0.1,
+        "安全": 0.2
+      },
+      "type": "strategy"
+    },
+    "冒险": {
+      "activation": 1.0,
+      "connections": {
+        "勇气": 0.2,
+        "不确定": 0.2,
+        "探索": 0.2
+      },
+      "type": "strategy"
+    },
+    "创新": {
+      "activation": 1.0,
+      "connections": {
+        "创造": 0.2,
+        "新": 0.2
+      },
+      "type": "strategy"
+    },
+    "饿": {
+      "activation": 0.9336241336919627,
+      "connections": {},
+      "type": "feeling"
+    },
+    "痛": {
+      "activation": 1.0,
+      "connections": {
+        "伤害": 0.1,
+        "悲伤": 0.1,
+        "愤怒": 0.1
+      },
+      "type": "feeling"
+    },
+    "怕": {
+      "activation": 1.0,
+      "connections": {
+        "伤害": 0.1,
+        "焦虑": 0.1
+      },
+      "type": "feeling"
+    },
+    "好": {
+      "activation": 1.0,
+      "connections": {
+        "正义": 0.1,
+        "安全": 0.1,
+        "善良": 0.1,
+        "帮助": 0.1,
+        "和谐": 0.1,
+        "给予": 0.1,
+        "接受": 0.1,
+        "偏好": 0.1,
+        "喜欢": 0.1,
+        "机会": 0.1,
+        "gold": 0.5,
+        "meat": 0.5,
+        "crystal": 0.5,
+        "apple": 0.5,
+        "goodmushroom": 0.5,
+        "berry": 0.5,
+        "water": 0.5
+      },
+      "type": "feeling"
+    },
+    "开心": {
+      "activation": 1.0,
+      "connections": {
+        "幸福": 0.1,
+        "满足": 0.1,
+        "快乐": 0.1
+      },
+      "type": "feeling"
+    },
+    "焦虑": {
+      "activation": 1.0,
+      "connections": {
+        "怕": 0.2,
+        "不确定": 0.2
+      },
+      "type": "feeling"
+    },
+    "无聊": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "feeling"
+    },
+    "满意": {
+      "activation": 1.0,
+      "connections": {
+        "自由": 0.1,
+        "幸福": 0.1,
+        "满足": 0.1,
+        "和谐": 0.1,
+        "喜欢": 0.1,
+        "快乐": 0.1,
+        "平静": 0.1,
+        "成功": 0.1
+      },
+      "type": "feeling"
+    },
+    "错": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "feeling"
+    },
+    "能量": {
+      "activation": 1.0,
+      "connections": {
+        "自由": 0.1,
+        "幸福": 0.1,
+        "安全": 0.1,
+        "希望": 0.1,
+        "平衡": 0.1,
+        "生存": 0.1,
+        "拥有": 0.1,
+        "失去": 0.1,
+        "得到": 0.1,
+        "快乐": 0.1,
+        "成功": 0.1
+      },
+      "type": "attribute"
+    },
+    "要": {
+      "activation": 0.46681206684598137,
+      "connections": {},
+      "type": "attribute"
+    },
+    "想": {
+      "activation": 0.3890100557049845,
+      "connections": {},
+      "type": "attribute"
+    },
+    "毒": {
+      "activation": 1.0,
+      "connections": {
+        "危险": 0.1
+      },
+      "type": "attribute"
+    },
+    "坏": {
+      "activation": 1.0,
+      "connections": {
+        "危险": 0.1,
+        "冲突": 0.1,
+        "拒绝": 0.1,
+        "讨厌": 0.1,
+        "不喜欢": 0.1,
+        "风险": 0.1,
+        "rock": 0.5,
+        "poisonberry": 0.5,
+        "mushroom": 0.5
+      },
+      "type": "attribute"
+    },
+    "新": {
+      "activation": 1.0,
+      "connections": {
+        "创造": 0.2,
+        "创新": 0.1,
+        "想象": 0.1,
+        "开始": 0.1,
+        "发现": 0.2,
+        "不同": 0.1
+      },
+      "type": "attribute"
+    },
+    "存在": {
+      "activation": 1.0,
+      "connections": {
+        "我": 0.2,
+        "意识": 0.2,
+        "自我": 0.2,
+        "生命": 0.1
+      },
+      "type": "attribute"
+    },
+    "自由": {
+      "activation": 1.0,
+      "connections": {
+        "能量": 0.2,
+        "安全": 0.2,
+        "满意": 0.2
+      },
+      "type": "abstract"
+    },
+    "正义": {
+      "activation": 1.0,
+      "connections": {
+        "好": 0.2
+      },
+      "type": "abstract"
+    },
+    "孤独": {
+      "activation": 1.0,
+      "connections": {
+        "他者": 0.2
+      },
+      "type": "feeling"
+    },
+    "幸福": {
+      "activation": 1.0,
+      "connections": {
+        "满意": 0.2,
+        "开心": 0.2,
+        "能量": 0.2
+      },
+      "type": "feeling"
+    },
+    "感激": {
+      "activation": 1.0,
+      "connections": {
+        "谢谢": 0.2,
+        "给予": 0.2,
+        "他者": 0.2,
+        "爱": 0.1
+      },
+      "type": "feeling"
+    },
+    "危险": {
+      "activation": 1.0,
+      "connections": {
+        "坏": 0.2,
+        "毒": 0.2,
+        "伤害": 0.2,
+        "风险": 0.1
+      },
+      "type": "attribute"
+    },
+    "伤害": {
+      "activation": 1.0,
+      "connections": {
+        "危险": 0.1,
+        "痛": 0.2,
+        "怕": 0.2,
+        "冲突": 0.1,
+        "愤怒": 0.1
+      },
+      "type": "action"
+    },
+    "安全": {
+      "activation": 1.0,
+      "connections": {
+        "自由": 0.1,
+        "好": 0.2,
+        "能量": 0.2,
+        "生存": 0.1,
+        "谨慎": 0.1,
+        "小心": 0.1
+      },
+      "type": "attribute"
+    },
+    "满足": {
+      "activation": 1.0,
+      "connections": {
+        "满意": 0.2,
+        "开心": 0.2
+      },
+      "type": "feeling"
+    },
+    "意义": {
+      "activation": 1.0,
+      "connections": {
+        "目的": 0.1,
+        "价值": 0.1,
+        "为什么": 0.2
+      },
+      "type": "abstract"
+    },
+    "自我": {
+      "activation": 1.0,
+      "connections": {
+        "存在": 0.1,
+        "我": 0.2,
+        "意识": 0.1,
+        "思考": 0.2,
+        "反思": 0.1
+      },
+      "type": "abstract"
+    },
+    "目的": {
+      "activation": 1.0,
+      "connections": {
+        "意义": 0.2,
+        "为什么": 0.1,
+        "行动": 0.2,
+        "目标": 0.1
+      },
+      "type": "abstract"
+    },
+    "探索": {
+      "activation": 1.0,
+      "connections": {
+        "好奇": 0.1,
+        "未知": 0.1,
+        "发现": 0.1,
+        "空间": 0.1,
+        "寻找": 0.1,
+        "冒险": 0.1
+      },
+      "type": "action"
+    },
+    "成长": {
+      "activation": 1.0,
+      "connections": {
+        "学习": 0.2,
+        "进化": 0.1,
+        "变化": 0.1
+      },
+      "type": "abstract"
+    },
+    "勇气": {
+      "activation": 1.0,
+      "connections": {
+        "自信": 0.1,
+        "冒险": 0.1,
+        "行动": 0.2
+      },
+      "type": "abstract"
+    },
+    "智慧": {
+      "activation": 1.0,
+      "connections": {
+        "思考": 0.2,
+        "学习": 0.2
+      },
+      "type": "abstract"
+    },
+    "善良": {
+      "activation": 1.0,
+      "connections": {
+        "好": 0.2,
+        "给予": 0.2,
+        "帮助": 0.2
+      },
+      "type": "abstract"
+    },
+    "帮助": {
+      "activation": 1.0,
+      "connections": {
+        "善良": 0.1,
+        "给予": 0.2,
+        "他者": 0.2,
+        "好": 0.2
+      },
+      "type": "action"
+    },
+    "爱": {
+      "activation": 1.0,
+      "connections": {
+        "感激": 0.2,
+        "给予": 0.2,
+        "他者": 0.2
+      },
+      "type": "feeling"
+    },
+    "希望": {
+      "activation": 1.0,
+      "connections": {
+        "能量": 0.2,
+        "未来": 0.1,
+        "行动": 0.2,
+        "梦想": 0.1
+      },
+      "type": "feeling"
+    },
+    "梦想": {
+      "activation": 1.0,
+      "connections": {
+        "希望": 0.2,
+        "想象": 0.2,
+        "未来": 0.1
+      },
+      "type": "feeling"
+    },
+    "回忆": {
+      "activation": 1.0,
+      "connections": {
+        "记忆": 0.1,
+        "过去": 0.2,
+        "经验": 0.2
+      },
+      "type": "abstract"
+    },
+    "时间": {
+      "activation": 1.0,
+      "connections": {
+        "一直": 0.2,
+        "总是": 0.2,
+        "变化": 0.1,
+        "未来": 0.1,
+        "过去": 0.1,
+        "现在": 0.1,
+        "继续": 0.1
+      },
+      "type": "abstract"
+    },
+    "空间": {
+      "activation": 1.0,
+      "connections": {
+        "移动": 0.1,
+        "探索": 0.2
+      },
+      "type": "abstract"
+    },
+    "变化": {
+      "activation": 1.0,
+      "connections": {
+        "时间": 0.2,
+        "进化": 0.1,
+        "成长": 0.2,
+        "不同": 0.1
+      },
+      "type": "abstract"
+    },
+    "平衡": {
+      "activation": 1.0,
+      "connections": {
+        "能量": 0.2,
+        "和谐": 0.1,
+        "平静": 0.1
+      },
+      "type": "abstract"
+    },
+    "和谐": {
+      "activation": 1.0,
+      "connections": {
+        "平衡": 0.2,
+        "好": 0.2,
+        "满意": 0.2
+      },
+      "type": "abstract"
+    },
+    "冲突": {
+      "activation": 1.0,
+      "connections": {
+        "坏": 0.2,
+        "伤害": 0.2
+      },
+      "type": "abstract"
+    },
+    "解决": {
+      "activation": 1.0,
+      "connections": {
+        "行动": 0.2,
+        "问题": 0.2,
+        "答案": 0.1,
+        "方法": 0.1
+      },
+      "type": "action"
+    },
+    "问题": {
+      "activation": 1.0,
+      "connections": {
+        "解决": 0.1,
+        "为什么": 0.2,
+        "答案": 0.1,
+        "困惑": 0.1,
+        "不确定": 0.1
+      },
+      "type": "abstract"
+    },
+    "答案": {
+      "activation": 1.0,
+      "connections": {
+        "解决": 0.2,
+        "问题": 0.2,
+        "知识": 0.2
+      },
+      "type": "abstract"
+    },
+    "知识": {
+      "activation": 1.0,
+      "connections": {
+        "答案": 0.1,
+        "学习": 0.1,
+        "记忆": 0.1,
+        "理解": 0.1,
+        "发现": 0.1,
+        "确定": 0.1,
+        "观察": 0.1,
+        "知道": 0.1
+      },
+      "type": "abstract"
+    },
+    "理解": {
+      "activation": 1.0,
+      "connections": {
+        "知识": 0.2,
+        "思考": 0.1,
+        "解释": 0.1,
+        "沟通": 0.1,
+        "理由": 0.1,
+        "知道": 0.1
+      },
+      "type": "action"
+    },
+    "适应": {
+      "activation": 1.0,
+      "connections": {
+        "进化": 0.2,
+        "生存": 0.2
+      },
+      "type": "action"
+    },
+    "生存": {
+      "activation": 1.0,
+      "connections": {
+        "适应": 0.1,
+        "能量": 0.2,
+        "安全": 0.2,
+        "生命": 0.1
+      },
+      "type": "action"
+    },
+    "生命": {
+      "activation": 1.0,
+      "connections": {
+        "生存": 0.2,
+        "意识": 0.2,
+        "存在": 0.2
+      },
+      "type": "abstract"
+    },
+    "学习": {
+      "activation": 1.0,
+      "connections": {
+        "成长": 0.1,
+        "智慧": 0.1,
+        "知识": 0.2,
+        "经验": 0.1,
+        "记住": 0.1,
+        "倾听": 0.1,
+        "好奇": 0.1
+      },
+      "type": "action"
+    },
+    "经验": {
+      "activation": 1.0,
+      "connections": {
+        "回忆": 0.1,
+        "学习": 0.2,
+        "记忆": 0.1,
+        "过去": 0.1
+      },
+      "type": "abstract"
+    },
+    "忘记": {
+      "activation": 1.0,
+      "connections": {
+        "记忆": 0.2
+      },
+      "type": "action"
+    },
+    "记住": {
+      "activation": 1.0,
+      "connections": {
+        "记忆": 0.2,
+        "学习": 0.2
+      },
+      "type": "action"
+    },
+    "想象": {
+      "activation": 1.0,
+      "connections": {
+        "梦想": 0.1,
+        "创造": 0.2,
+        "思考": 0.2,
+        "新": 0.2
+      },
+      "type": "action"
+    },
+    "未来": {
+      "activation": 1.0,
+      "connections": {
+        "希望": 0.2,
+        "梦想": 0.2,
+        "时间": 0.2
+      },
+      "type": "abstract"
+    },
+    "过去": {
+      "activation": 1.0,
+      "connections": {
+        "回忆": 0.1,
+        "时间": 0.2,
+        "记忆": 0.2,
+        "经验": 0.2
+      },
+      "type": "abstract"
+    },
+    "现在": {
+      "activation": 1.0,
+      "connections": {
+        "时间": 0.2
+      },
+      "type": "abstract"
+    },
+    "开始": {
+      "activation": 1.0,
+      "connections": {
+        "行动": 0.2,
+        "新": 0.2
+      },
+      "type": "action"
+    },
+    "结束": {
+      "activation": 1.0,
+      "connections": {
+        "停止": 0.1,
+        "完成": 0.1
+      },
+      "type": "action"
+    },
+    "继续": {
+      "activation": 1.0,
+      "connections": {
+        "行动": 0.2,
+        "时间": 0.2
+      },
+      "type": "action"
+    },
+    "停止": {
+      "activation": 1.0,
+      "connections": {
+        "结束": 0.2,
+        "行动": 0.2
+      },
+      "type": "action"
+    },
+    "行动": {
+      "activation": 1.0,
+      "connections": {
+        "目的": 0.1,
+        "勇气": 0.1,
+        "希望": 0.1,
+        "解决": 0.1,
+        "开始": 0.1,
+        "继续": 0.1,
+        "停止": 0.1,
+        "做": 0.1,
+        "移动": 0.2,
+        "决定": 0.1,
+        "愤怒": 0.1,
+        "自信": 0.1,
+        "目标": 0.1,
+        "方向": 0.1,
+        "方法": 0.1,
+        "执行": 0.1,
+        "尝试": 0.1
+      },
+      "type": "action"
+    },
+    "移动": {
+      "activation": 1.0,
+      "connections": {
+        "空间": 0.2,
+        "行动": 0.1,
+        "走": 0.2,
+        "方向": 0.1
+      },
+      "type": "action"
+    },
+    "寻找": {
+      "activation": 1.0,
+      "connections": {
+        "找": 0.2,
+        "探索": 0.2,
+        "目标": 0.2
+      },
+      "type": "action"
+    },
+    "发现": {
+      "activation": 1.0,
+      "connections": {
+        "探索": 0.2,
+        "新": 0.1,
+        "知识": 0.2
+      },
+      "type": "action"
+    },
+    "拥有": {
+      "activation": 1.0,
+      "connections": {
+        "能量": 0.2,
+        "得到": 0.1
+      },
+      "type": "action"
+    },
+    "失去": {
+      "activation": 1.0,
+      "connections": {
+        "能量": 0.2
+      },
+      "type": "action"
+    },
+    "得到": {
+      "activation": 1.0,
+      "connections": {
+        "拥有": 0.2,
+        "能量": 0.2,
+        "接受": 0.1
+      },
+      "type": "action"
+    },
+    "接受": {
+      "activation": 1.0,
+      "connections": {
+        "得到": 0.2,
+        "他者": 0.2,
+        "好": 0.2
+      },
+      "type": "action"
+    },
+    "拒绝": {
+      "activation": 1.0,
+      "connections": {
+        "坏": 0.2,
+        "不喜欢": 0.1
+      },
+      "type": "action"
+    },
+    "选择": {
+      "activation": 1.0,
+      "connections": {
+        "决定": 0.1,
+        "偏好": 0.1,
+        "评估": 0.1,
+        "判断": 0.1,
+        "优先": 0.1
+      },
+      "type": "action"
+    },
+    "决定": {
+      "activation": 1.0,
+      "connections": {
+        "选择": 0.2,
+        "思考": 0.2,
+        "行动": 0.2
+      },
+      "type": "action"
+    },
+    "偏好": {
+      "activation": 1.0,
+      "connections": {
+        "选择": 0.2,
+        "好": 0.2,
+        "喜欢": 0.1
+      },
+      "type": "attribute"
+    },
+    "喜欢": {
+      "activation": 1.0,
+      "connections": {
+        "偏好": 0.2,
+        "好": 0.2,
+        "满意": 0.2
+      },
+      "type": "feeling"
+    },
+    "讨厌": {
+      "activation": 1.0,
+      "connections": {
+        "坏": 0.2,
+        "不喜欢": 0.1
+      },
+      "type": "feeling"
+    },
+    "不喜欢": {
+      "activation": 1.0,
+      "connections": {
+        "讨厌": 0.2,
+        "坏": 0.2,
+        "拒绝": 0.2
+      },
+      "type": "feeling"
+    },
+    "快乐": {
+      "activation": 1.0,
+      "connections": {
+        "开心": 0.2,
+        "满意": 0.2,
+        "能量": 0.2
+      },
+      "type": "feeling"
+    },
+    "悲伤": {
+      "activation": 1.0,
+      "connections": {
+        "痛": 0.2
+      },
+      "type": "feeling"
+    },
+    "愤怒": {
+      "activation": 1.0,
+      "connections": {
+        "痛": 0.2,
+        "伤害": 0.2,
+        "行动": 0.2
+      },
+      "type": "feeling"
+    },
+    "平静": {
+      "activation": 1.0,
+      "connections": {
+        "平衡": 0.2,
+        "满意": 0.2
+      },
+      "type": "feeling"
+    },
+    "困惑": {
+      "activation": 1.0,
+      "connections": {
+        "不确定": 0.1,
+        "问题": 0.2,
+        "思考": 0.2,
+        "不知道": 0.1
+      },
+      "type": "feeling"
+    },
+    "确定": {
+      "activation": 1.0,
+      "connections": {
+        "知道": 0.1,
+        "知识": 0.2,
+        "自信": 0.1,
+        "判断": 0.1
+      },
+      "type": "attribute"
+    },
+    "不确定": {
+      "activation": 1.0,
+      "connections": {
+        "焦虑": 0.1,
+        "困惑": 0.2,
+        "问题": 0.2,
+        "未知": 0.1,
+        "冒险": 0.1,
+        "可能": 0.1
+      },
+      "type": "attribute"
+    },
+    "自信": {
+      "activation": 1.0,
+      "connections": {
+        "勇气": 0.2,
+        "确定": 0.2,
+        "行动": 0.2
+      },
+      "type": "feeling"
+    },
+    "小心": {
+      "activation": 1.0,
+      "connections": {
+        "谨慎": 0.2,
+        "安全": 0.2,
+        "观察": 0.1
+      },
+      "type": "action"
+    },
+    "观察": {
+      "activation": 1.0,
+      "connections": {
+        "小心": 0.2,
+        "看": 0.2,
+        "知识": 0.2
+      },
+      "type": "action"
+    },
+    "倾听": {
+      "activation": 1.0,
+      "connections": {
+        "他者": 0.2,
+        "学习": 0.2
+      },
+      "type": "action"
+    },
+    "交流": {
+      "activation": 1.0,
+      "connections": {
+        "他者": 0.2,
+        "沟通": 0.1
+      },
+      "type": "action"
+    },
+    "沟通": {
+      "activation": 1.0,
+      "connections": {
+        "交流": 0.2,
+        "理解": 0.2,
+        "他者": 0.2,
+        "合作": 0.1,
+        "解释": 0.1
+      },
+      "type": "action"
+    },
+    "合作": {
+      "activation": 1.0,
+      "connections": {
+        "沟通": 0.2,
+        "共同": 0.1,
+        "目标": 0.2
+      },
+      "type": "action"
+    },
+    "共同": {
+      "activation": 1.0,
+      "connections": {
+        "合作": 0.2,
+        "他者": 0.2
+      },
+      "type": "attribute"
+    },
+    "目标": {
+      "activation": 1.0,
+      "connections": {
+        "寻找": 0.1,
+        "合作": 0.1,
+        "目的": 0.2,
+        "行动": 0.2,
+        "方向": 0.1,
+        "重要": 0.1,
+        "优先": 0.1,
+        "完成": 0.1,
+        "机会": 0.1
+      },
+      "type": "abstract"
+    },
+    "方向": {
+      "activation": 1.0,
+      "connections": {
+        "目标": 0.2,
+        "移动": 0.2,
+        "行动": 0.2
+      },
+      "type": "abstract"
+    },
+    "方法": {
+      "activation": 1.0,
+      "connections": {
+        "如何": 0.1,
+        "行动": 0.2,
+        "解决": 0.2
+      },
+      "type": "abstract"
+    },
+    "如何": {
+      "activation": 1.0,
+      "connections": {
+        "方法": 0.2,
+        "为什么": 0.2,
+        "思考": 0.2
+      },
+      "type": "meta"
+    },
+    "原因": {
+      "activation": 1.0,
+      "connections": {
+        "为什么": 0.2,
+        "理由": 0.1,
+        "解释": 0.2
+      },
+      "type": "abstract"
+    },
+    "理由": {
+      "activation": 1.0,
+      "connections": {
+        "原因": 0.2,
+        "解释": 0.1,
+        "理解": 0.2
+      },
+      "type": "abstract"
+    },
+    "解释": {
+      "activation": 1.0,
+      "connections": {
+        "理解": 0.2,
+        "原因": 0.1,
+        "理由": 0.2,
+        "沟通": 0.2
+      },
+      "type": "action"
+    },
+    "知道": {
+      "activation": 1.0,
+      "connections": {
+        "确定": 0.2,
+        "知识": 0.2,
+        "理解": 0.2
+      },
+      "type": "action"
+    },
+    "未知": {
+      "activation": 1.0,
+      "connections": {
+        "探索": 0.2,
+        "不确定": 0.2,
+        "不知道": 0.1,
+        "好奇": 0.1
+      },
+      "type": "abstract"
+    },
+    "不知道": {
+      "activation": 1.0,
+      "connections": {
+        "未知": 0.2,
+        "困惑": 0.2,
+        "好奇": 0.2
+      },
+      "type": "feeling"
+    },
+    "好奇": {
+      "activation": 1.0,
+      "connections": {
+        "探索": 0.2,
+        "不知道": 0.1,
+        "未知": 0.2,
+        "学习": 0.2
+      },
+      "type": "feeling"
+    },
+    "不同": {
+      "activation": 1.0,
+      "connections": {
+        "新": 0.2,
+        "变化": 0.2,
+        "对比": 0.1
+      },
+      "type": "attribute"
+    },
+    "相同": {
+      "activation": 1.0,
+      "connections": {
+        "相似": 0.1,
+        "对比": 0.1
+      },
+      "type": "attribute"
+    },
+    "相似": {
+      "activation": 1.0,
+      "connections": {
+        "相同": 0.2,
+        "比较": 0.1
+      },
+      "type": "attribute"
+    },
+    "对比": {
+      "activation": 1.0,
+      "connections": {
+        "不同": 0.2,
+        "相同": 0.2,
+        "比较": 0.1
+      },
+      "type": "action"
+    },
+    "比较": {
+      "activation": 1.0,
+      "connections": {
+        "相似": 0.2,
+        "对比": 0.2,
+        "评估": 0.1
+      },
+      "type": "action"
+    },
+    "评估": {
+      "activation": 1.0,
+      "connections": {
+        "选择": 0.2,
+        "比较": 0.2,
+        "判断": 0.1,
+        "价值": 0.1
+      },
+      "type": "action"
+    },
+    "判断": {
+      "activation": 1.0,
+      "connections": {
+        "评估": 0.2,
+        "确定": 0.2,
+        "选择": 0.2
+      },
+      "type": "action"
+    },
+    "价值": {
+      "activation": 1.0,
+      "connections": {
+        "意义": 0.2,
+        "评估": 0.2,
+        "重要": 0.1
+      },
+      "type": "abstract"
+    },
+    "重要": {
+      "activation": 1.0,
+      "connections": {
+        "价值": 0.2,
+        "目标": 0.2,
+        "优先": 0.1
+      },
+      "type": "attribute"
+    },
+    "优先": {
+      "activation": 1.0,
+      "connections": {
+        "重要": 0.2,
+        "选择": 0.2,
+        "目标": 0.2
+      },
+      "type": "action"
+    },
+    "做": {
+      "activation": 1.0,
+      "connections": {
+        "行动": 0.2,
+        "执行": 0.1,
+        "完成": 0.2,
+        "尝试": 0.1
+      },
+      "type": "action"
+    },
+    "执行": {
+      "activation": 1.0,
+      "connections": {
+        "做": 0.2,
+        "行动": 0.2,
+        "完成": 0.2
+      },
+      "type": "action"
+    },
+    "完成": {
+      "activation": 1.0,
+      "connections": {
+        "结束": 0.2,
+        "做": 0.1,
+        "执行": 0.1,
+        "成功": 0.1,
+        "目标": 0.2
+      },
+      "type": "action"
+    },
+    "成功": {
+      "activation": 1.0,
+      "connections": {
+        "完成": 0.2,
+        "满意": 0.2,
+        "能量": 0.2
+      },
+      "type": "feeling"
+    },
+    "失败": {
+      "activation": 0.0,
+      "connections": {},
+      "type": "feeling"
+    },
+    "尝试": {
+      "activation": 1.0,
+      "connections": {
+        "做": 0.2,
+        "行动": 0.2
+      },
+      "type": "action"
+    },
+    "可能": {
+      "activation": 1.0,
+      "connections": {
+        "不确定": 0.2,
+        "机会": 0.1,
+        "风险": 0.1
+      },
+      "type": "attribute"
+    },
+    "机会": {
+      "activation": 1.0,
+      "connections": {
+        "可能": 0.2,
+        "好": 0.2,
+        "目标": 0.2
+      },
+      "type": "abstract"
+    },
+    "风险": {
+      "activation": 1.0,
+      "connections": {
+        "可能": 0.2,
+        "坏": 0.2,
+        "危险": 0.2
+      },
+      "type": "abstract"
+    },
+    "gold": {
+      "activation": 0.0,
+      "connections": {
+        "好": 1.2,
+        "能量": 0.5
+      },
+      "type": "object"
+    }
+  },
+  "type_weights": {
+    "self": 1.3194787630628724,
+    "feeling": 1.055583010450298,
+    "action": 0.7916872578377234,
+    "object": 0.527791505225149,
+    "abstract": 0.9236351341440106,
+    "attribute": 0.6597393815314362,
+    "meta": 0.6597393815314362
+  },
+  "word_weights": {
+    "意": 1.2300000000000002,
+    "谨": 1.2800000000000002,
+    "慎": 1.2800000000000002,
+    "给": 1.5,
+    "识": 1.2300000000000002,
+    "谢": 1.4300000000000004,
+    "我": 1.4100000000000004,
+    "予": 1.5,
+    "由": 1.5,
+    "自": 1.5,
+    "能": 1.5,
+    "量": 1.5,
+    "饿": 1.2000000000000002,
+    "d": 0.98,
+    "o": 0.98,
+    "g": 0.98,
+    "l": 0.98
+  },
+  "utterance_effects": {
+    "意": 0.19914560000000003,
+    "谨": 0.32068608,
+    "慎": 0.32068608,
+    "给": 0.307197478533333,
+    "识": 0.19914560000000003,
+    "谢": 0.21902578176000004,
+    "我": 0.2605356974080001,
+    "予": 0.307197478533333,
+    "由": 0.18916600549376006,
+    "自": 0.18916600549376006,
+    "能": 0.30621231611484573,
+    "量": 0.30621231611484573,
+    "饿": 0.21408000000000002,
+    "d": -0.04000000000000001,
+    "o": -0.04000000000000001,
+    "g": -0.04000000000000001,
+    "l": -0.04000000000000001
+  },
+  "type_order": [
+    "self",
+    "feeling",
+    "abstract",
+    "attribute",
+    "action",
+    "object",
+    "meta"
+  ],
+  "experience_log": [
+    {
+      "action": "吃",
+      "object": "gold",
+      "energy_change": 60,
+      "timestamp": 0
+    },
+    {
+      "action": "吃",
+      "object": "meat",
+      "energy_change": 55,
+      "timestamp": 1
+    },
+    {
+      "action": "吃",
+      "object": "crystal",
+      "energy_change": 45,
+      "timestamp": 2
+    },
+    {
+      "action": "吃",
+      "object": "crystal",
+      "energy_change": 45,
+      "timestamp": 3
+    },
+    {
+      "action": "吃",
+      "object": "apple",
+      "energy_change": 25,
+      "timestamp": 4
+    },
+    {
+      "action": "吃",
+      "object": "apple",
+      "energy_change": 25,
+      "timestamp": 5
+    },
+    {
+      "action": "吃",
+      "object": "goodmushroom",
+      "energy_change": 20,
+      "timestamp": 6
+    },
+    {
+      "action": "吃",
+      "object": "berry",
+      "energy_change": 15,
+      "timestamp": 7
+    },
+    {
+      "action": "吃",
+      "object": "water",
+      "energy_change": 8,
+      "timestamp": 8
+    },
+    {
+      "action": "吃",
+      "object": "rock",
+      "energy_change": -12,
+      "timestamp": 9
+    },
+    {
+      "action": "吃",
+      "object": "poisonberry",
+      "energy_change": -20,
+      "timestamp": 10
+    },
+    {
+      "action": "吃",
+      "object": "mushroom",
+      "energy_change": -30,
+      "timestamp": 11
+    },
+    {
+      "action": "吃",
+      "object": "gold",
+      "energy_change": 60,
+      "timestamp": 12
+    },
+    {
+      "action": "吃",
+      "object": "goodmushroom",
+      "energy_change": 20,
+      "timestamp": 13
+    },
+    {
+      "action": "吃",
+      "object": "gold",
+      "energy_change": 60,
+      "timestamp": 14
+    },
+    {
+      "action": "吃",
+      "object": "apple",
+      "energy_change": 25,
+      "timestamp": 15
+    },
+    {
+      "action": "吃",
+      "object": "apple",
+      "energy_change": 25,
+      "timestamp": 16
+    },
+    {
+      "action": "吃",
+      "object": "gold",
+      "energy_change": 60,
+      "timestamp": 17
+    }
+  ],
+  "utterance_history": [
+    {
+      "utterance": "我谢谢给予意识谨慎",
+      "energy_before": 150,
+      "state_before": {
+        "hunger": 0.5,
+        "satisfaction": 0,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.43812581022520547,
+        "anxiety": 0,
+        "boredom": 0.0,
+        "creativity": 0.5951197190531525
+      },
+      "timestamp": 0
+    },
+    {
+      "utterance": "自由给予能量谨慎",
+      "energy_before": 209,
+      "state_before": {
+        "hunger": 0.30333333333333334,
+        "satisfaction": 0.6900000000000001,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.4513430323369376,
+        "anxiety": 0.8999999999999999,
+        "boredom": 0.0,
+        "creativity": 0.45248222600303867
+      },
+      "timestamp": 1
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 263,
+      "state_before": {
+        "hunger": 0.1233333333333333,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.45520419445965105,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.3806807332697398
+      },
+      "timestamp": 2
+    },
+    {
+      "utterance": "饿能量意识谨慎",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.331480002366114,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.4671595887755294
+      },
+      "timestamp": 3
+    },
+    {
+      "utterance": "谢谢自由给予饿能量",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.310195018451709,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.538982212167058
+      },
+      "timestamp": 4
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.41233113457195264,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.4642157089104272
+      },
+      "timestamp": 5
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.3269827353729419,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.3903162394691344
+      },
+      "timestamp": 6
+    },
+    {
+      "utterance": "谢谢自由给予能量意识",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.49634210889441394,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.37312177771382693
+      },
+      "timestamp": 7
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.43265361646275835,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5998866269946543
+      },
+      "timestamp": 8
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.3680924001295543,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.37627472662088884
+      },
+      "timestamp": 9
+    },
+    {
+      "utterance": "给予能量谨慎gold",
+      "energy_before": 286,
+      "state_before": {
+        "hunger": 0.046666666666666634,
+        "satisfaction": 0.8464,
+        "fear": 0.2112,
+        "pain": 0.24599999999999997,
+        "curiosity": 0.35378674219546724,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5420155461684747
+      },
+      "timestamp": 10
+    },
+    {
+      "utterance": "我自由给予能量意识",
+      "energy_before": 265,
+      "state_before": {
+        "hunger": 0.1166666666666667,
+        "satisfaction": 0.778688,
+        "fear": 0.537856,
+        "pain": 0.6117199999999999,
+        "curiosity": 0.34355273776028694,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5058914740129989
+      },
+      "timestamp": 11
+    },
+    {
+      "utterance": "我谢谢自由给予意识！",
+      "energy_before": 234,
+      "state_before": {
+        "hunger": 0.21999999999999997,
+        "satisfaction": 0.7163929600000001,
+        "fear": 0.88,
+        "pain": 0.82,
+        "curiosity": 0.3216234422916103,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.4868597026045992
+      },
+      "timestamp": 12
+    },
+    {
+      "utterance": "我谢谢饿给予能量！",
+      "energy_before": 233,
+      "state_before": {
+        "hunger": 0.22333333333333338,
+        "satisfaction": 0.6590815232000001,
+        "fear": 0.7744,
+        "pain": 0.6723999999999999,
+        "curiosity": 0.43481467409384567,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.3645380100244977
+      },
+      "timestamp": 12
+    },
+    {
+      "utterance": "我饿自由给予能量！",
+      "energy_before": 232,
+      "state_before": {
+        "hunger": 0.22666666666666668,
+        "satisfaction": 0.6063550013440001,
+        "fear": 0.681472,
+        "pain": 0.5513679999999999,
+        "curiosity": 0.49577831671300865,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5474590531660802
+      },
+      "timestamp": 12
+    },
+    {
+      "utterance": "我饿自由给予能量！",
+      "energy_before": 291,
+      "state_before": {
+        "hunger": 0.030000000000000027,
+        "satisfaction": 0.92,
+        "fear": 0.59969536,
+        "pain": 0.4521217599999999,
+        "curiosity": 0.3546982826055259,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5866874292415816
+      },
+      "timestamp": 13
+    },
+    {
+      "utterance": "谢谢给予能量意识谨慎",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0.5277319168,
+        "pain": 0.37073984319999986,
+        "curiosity": 0.36964089638355346,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.49225110332289235
+      },
+      "timestamp": 14
+    },
+    {
+      "utterance": "我谢谢自由饿给予！",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0.46440408678399997,
+        "pain": 0.3040066714239999,
+        "curiosity": 0.34092203979055913,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.3642531596821639
+      },
+      "timestamp": 15
+    },
+    {
+      "utterance": "我自由饿给予能量",
+      "energy_before": 298,
+      "state_before": {
+        "hunger": 0.00666666666666671,
+        "satisfaction": 0.8464,
+        "fear": 0.40867559636991996,
+        "pain": 0.2492854705676799,
+        "curiosity": 0.43234554853955365,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5516819041180242
+      },
+      "timestamp": 15
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 297,
+      "state_before": {
+        "hunger": 0.010000000000000009,
+        "satisfaction": 0.778688,
+        "fear": 0.35963452480552954,
+        "pain": 0.2044140858654975,
+        "curiosity": 0.48525598207253556,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5506243427814601
+      },
+      "timestamp": 15
+    },
+    {
+      "utterance": "谢谢自由给予能量意识",
+      "energy_before": 296,
+      "state_before": {
+        "hunger": 0.013333333333333308,
+        "satisfaction": 0.7163929600000001,
+        "fear": 0.316478381828866,
+        "pain": 0.16761955040970794,
+        "curiosity": 0.3437187728969006,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5045211474600226
+      },
+      "timestamp": 15
+    },
+    {
+      "utterance": "谢谢自由给予饿gold",
+      "energy_before": 299,
+      "state_before": {
+        "hunger": 0.0033333333333332993,
+        "satisfaction": 0.92,
+        "fear": 0.2785009760094021,
+        "pain": 0.1374480313359605,
+        "curiosity": 0.3209647673394002,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.45741520765132515
+      },
+      "timestamp": 16
+    },
+    {
+      "utterance": "我谢谢自由给予能量",
+      "energy_before": 298,
+      "state_before": {
+        "hunger": 0.00666666666666671,
+        "satisfaction": 0.8464,
+        "fear": 0.24508085888827386,
+        "pain": 0.1127073856954876,
+        "curiosity": 0.4926754178645015,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.4379456485048429
+      },
+      "timestamp": 16
+    },
+    {
+      "utterance": "我自由给予能量谨慎",
+      "energy_before": 297,
+      "state_before": {
+        "hunger": 0.010000000000000009,
+        "satisfaction": 0.778688,
+        "fear": 0.215671155821681,
+        "pain": 0.09242005627029982,
+        "curiosity": 0.4312125177026599,
+        "anxiety": 1.0,
+        "boredom": 0.0,
+        "creativity": 0.5217719088105152
+      },
+      "timestamp": 16
+    },
+    {
+      "utterance": "我给予能量谨慎",
+      "energy_before": 150,
+      "state_before": {
+        "hunger": 0.5,
+        "satisfaction": 0,
+        "fear": 0,
+        "pain": 0,
+        "curiosity": 0.3604132702804211,
+        "anxiety": 0,
+        "boredom": 0.0,
+        "creativity": 0.4576566256164888,
+        "loneliness": 0.05,
+        "gratitude": 0.0,
+        "confusion": 1.0,
+        "confidence": 0,
+        "frustration": 0
+      },
+      "timestamp": 17
+    }
+  ]
+}
